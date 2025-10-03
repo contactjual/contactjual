@@ -21,7 +21,7 @@ I specialize in crafting websites that are responsive, efficient, and tailored t
   - C Programming (Efficient Algorithms, Problem Solving)  
 
 - **CMS Expertise**:  
-  - WordPress (Theme Customization, Plugin Development)  
+  - WordPress (Theme, Plugin Customization)  
 
 - **Tools & Technologies**:  
   - Git & GitHub (Version Control)  
