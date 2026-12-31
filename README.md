@@ -1,61 +1,103 @@
-# 👋 Hi, I'm Jual!  
+# 👋 Hi, I'm Jual Rana!
 
 ![Banner](https://raw.githubusercontent.com/contactjual/contactjual/main/Black%20Minimal%20Business%20Personal%20Profile%20Linkedin%20Banner.png)
 
-A dedicated **Web Developer** with a passion for creating dynamic, user-friendly, and scalable web applications. I enjoy solving complex problems and delivering creative solutions through technology.
+**Forward Deployed Engineer | FDE-Minded Full-Stack Engineer**
+
+I build practical software solutions by combining engineering, problem-solving, AI-powered technologies, and business understanding. My focus is on building end-to-end applications, integrating systems, and delivering solutions to real-world problems.
 
 ---
 
-## 🌟 About Me  
-I specialize in crafting websites that are responsive, efficient, and tailored to client needs. My goal is to make the web accessible, functional, and beautiful for everyone.
+## 🚀 FDE & Full-Stack Engineering
+
+- Full-Cycle Software Engineering
+- Frontend Engineering: React, Next.js, TypeScript
+- Backend Engineering: Python, FastAPI
+- REST API Development, API Design & Integration
+- Database Engineering: PostgreSQL, SQL, Supabase
+- Authentication, Authorization & JWT
+- AI-Native & Agentic Engineering
+- LLM APIs, AI Integration & Prompt Engineering
+- Retrieval-Augmented Generation (RAG)
+- Semantic Search, Embeddings & pgvector
+- AI Agents, Tool Calling & MCP
+- Workflow Automation & n8n
+- Business Discovery & Requirements Engineering
+- Solution Architecture & Technical Planning
+- Software Testing, Code Review & Security
+- Client Communication & End-to-End Delivery
+
+## 🛠️ Technologies & Tools
+
+**Programming Languages**
+- JavaScript, TypeScript, Python
+- PHP, C
+
+**Frontend**
+- HTML5, CSS3, Tailwind CSS
+- React.js, Next.js
+- Responsive Web Design
+
+**Backend & API**
+- Python, FastAPI
+- REST APIs, HTTP Methods, CRUD Operations
+- API Integration & Data Validation
+
+**Database**
+- PostgreSQL, SQL, Supabase
+- Relational Database Design
+
+**AI & Agentic Engineering**
+- LLM APIs, RAG, Semantic Search
+- AI Agents, Tool & Function Calling
+- MCP, n8n, AI Coding Agents
+- Claude Code, Cursor, OpenCode
+
+**DevOps & Deployment**
+- Git, GitHub
+- Docker, Docker Compose
+- GitHub Actions, CI/CD
+- Linux, Nginx
+- DNS, SSL & HTTPS
+
+## 💡 Previous Skills & Experience
+
+- WordPress & WooCommerce Development
+- Elementor Pro & Theme Customization
+- JetEngine & Crocoblock
+- PHP Development & Customization
+- Website Performance Optimization
+- Website Debugging & Responsive Design
+- SEO Implementation & Website Management
 
 ---
 
-## 💻 Skills and Expertise  
-- **Frontend Development**:  
-  - HTML5, CSS3, JavaScript (DOM Manipulation, ES6+ Features)  
-  - Responsive Web Design (Media Queries, Flexbox, Grid)  
+## 🎯 Engineering Interests
 
-- **Backend Development**:  
-  - PHP (Form Handling, Database Integration)  
-  - C Programming (Efficient Algorithms, Problem Solving)  
-
-- **CMS Expertise**:  
-  - WordPress (Theme, Plugin Customization)  
-
-- **Tools & Technologies**:  
-  - Git & GitHub (Version Control)  
-  - Debugging (Browser DevTools)  
-  - Website Performance Optimization  
+- Building end-to-end software products
+- Solving real-world business problems with technology
+- AI-powered application development
+- Backend architecture and system integration
+- Automation and intelligent workflows
+- Production-ready software delivery
 
 ---
 
-## 🌟 What I Offer  
-- Responsive and dynamic full-stack web development  
-- WordPress theme and plugin customization tailored to client needs  
-- Scalable and SEO-friendly website development  
-- Website debugging, optimization, and performance enhancement  
-- Providing consultation on web-based solutions for businesses  
+## 🤝 Connect With Me
+
+- **Portfolio:** https://jual.coderloft.com/
+- **LinkedIn:** https://www.linkedin.com/in/contactjual/
+- **GitHub:** https://github.com/contactjual
+- **Email:** contactjual@gmail.com
 
 ---
 
-## 📞 Connect with Me  
-[![GitHub](https://img.shields.io/badge/GitHub-contactjual-brightgreen)](https://github.com/contactjual)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://linkedin.com/in/contactjual)  
+## 📊 GitHub Stats
+
+![Jual's GitHub stats](https://github-readme-stats.vercel.app/api?username=contactjual&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=contactjual&layout=compact&theme=radical)
 
 ---
 
-## 📊 GitHub Stats  
-![Jual's GitHub stats](https://github-readme-stats.vercel.app/api?username=contactjual&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=contactjual&layout=compact&theme=radical)  
-
----
-
-### 🎯 I’m Always Learning  
-I believe in lifelong learning and staying updated with the latest trends in web development.  
-- 🔍 **Currently Learning**: Advanced JavaScript and React.js  
-- 🚀 **Upcoming Goals**: Diving deeper into Node.js and MongoDB to strengthen my MERN stack development skills.  
-
----
-
-Feel free to explore my repositories and connect with me. Let’s build something amazing together!
+*Building practical solutions. Solving real-world problems. Engineering for impact.*
